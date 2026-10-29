@@ -69,7 +69,7 @@ export default function DecksPorchesSunroomsPage() {
       <ScrollReveal><section className="outdoor-ad-options" id="options">
         <div className="site-container outdoor-ad-options-heading"><span>Choose your<br />outside way!</span><p>Start with the space that fits how you want to live. These Raleigh starting prices help begin the conversation; your final proposal follows a review of your home and property.</p></div>
         <div className="site-container outdoor-options-offer">
-          <div><span>Limited Raleigh offer</span><strong>Save up to <em>$1,500</em> on your project<sup>*</sup></strong><p>Discount is determined by the total cost of the project and is limited to the first 10 projects that go under contract before December 1.</p></div>
+          <div><span>Limited Raleigh offer</span><strong>Save up to <em>$1,500</em> on your project<sup>*</sup></strong><p>Discount is determined by the total cost of the project.</p></div>
           <a href="#consultation" className={buttonVariants({ size: "lg" })}>Request a consultation <ArrowRight size={18} /></a>
         </div>
         <div className="site-container outdoor-ad-option-grid">

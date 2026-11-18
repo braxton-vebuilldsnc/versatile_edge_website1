@@ -79,7 +79,7 @@ export default function DecksPorchesSunroomsPage() {
                 <ResponsiveImage src={option.image} alt={option.alt} sizes="(max-width: 760px) calc(100vw - 30px), 33vw" />
                 <span>Tap to zoom</span>
               </button>
-              {index === 1 ? <a className="outdoor-project-spotlight" href="/projects/mazingo-covered-porch-addition"><span>Visit one of our<br />current projects</span><ArrowRight size={18} aria-hidden="true" /></a> : null}
+              {index === 1 ? <a className="outdoor-project-spotlight" href="/projects/mazingo-covered-porch-addition"><span>See one of our<br />recent projects</span><ArrowRight size={18} aria-hidden="true" /></a> : null}
             </div>
             <div className="outdoor-option-content"><span className="outdoor-option-number">0{index + 1} / Raleigh living</span><h3>{option.name}</h3><div className="outdoor-price"><small>Typically starting at</small><strong>{option.startingPrice}</strong></div><p>{option.note}</p><a href="#consultation" className="text-link">Plan this space <ArrowRight size={17} /></a></div>
           </article>)}

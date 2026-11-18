@@ -108,7 +108,7 @@ export const services = [
     highlights: ["Decks and screened porches", "Covered outdoor living", "Durable, climate-aware materials"],
     projectSpotlight: {
       slug: "mazingo-covered-porch-addition",
-      label: "Follow the Mazingo covered porch addition in Raleigh",
+      label: "See the Mazingo covered porch addition in Raleigh",
     },
     faq: [
       ["Can you add a roof or screened enclosure?", "Yes. We evaluate the existing structure, rooflines, drainage, and permit requirements before finalizing the design."],
@@ -212,7 +212,7 @@ export const servicePageContent: Record<string, {
 export const projects = [
   { title: "Custom Woodworking Projects", category: "Custom Woodworking", location: "Versatile Edge Project", image: "/images/projects/custom-woodworking-builtins-staged.png", summary: "Custom fireplace built-ins, closet storage, and entry landing zones tailored to everyday life." },
   { title: "Mid-Century Bath Renovation", category: "Bathrooms", location: "Cary, NC", image: "/images/projects/mid-century-bath-cary-shower.webp", summary: "A Cary bathroom renovation with a green tiled shower, walnut double vanity, patterned wallcovering, and open wood shelving." },
-  { title: "Mazingo – Covered Porch Addition", category: "Outdoor Living", location: "Raleigh, NC", image: "/images/projects/mazingo-covered-porch-framing-overall.webp", summary: "An in-progress 21-by-14-foot covered porch addition with elevated framing and a new gable roof connected to the existing townhouse." },
+  { title: "Mazingo – Covered Porch Addition", category: "Outdoor Living", location: "Raleigh, NC", image: "/images/projects/mazingo-covered-porch-finished-entry.webp", summary: "A 21-by-14-foot covered porch with a gable roof, screened walls, and a finished ceiling." },
   { title: "Hutter Kitchen — Gathering Island", category: "Kitchens", location: "Historic Raleigh, NC", image: "/images/projects/hutter-kitchen-05.webp", summary: "A generous working island, tailored white cabinetry, warm brass lighting, and a dedicated pantry create a kitchen made for everyday gathering." },
   { title: "Hutter Kitchen — Family Room Addition", category: "Kitchens", location: "Versatile Edge Project", image: "/images/projects/hutter-kitchen-03.webp", summary: "The renovated kitchen opens naturally into a light-filled family room addition, creating an inviting everyday gathering space around the home’s original brick fireplace." },
   { title: "Hutter Kitchen — Cooking Wall", category: "Kitchens", location: "Versatile Edge Project", image: "/images/projects/hutter-kitchen-02.webp", summary: "Integrated appliances, a statement range hood, and full-height geometric tile bring performance and visual rhythm to the cooking zone." },
@@ -283,20 +283,29 @@ export const namedProjects = [
     title: "Mazingo – Covered Porch Addition",
     shortTitle: "Mazingo – Covered Porch",
     seoTitle: "Mazingo Covered Porch Addition in Raleigh, NC | Versatile Edge",
-    metaDescription: "Follow the Mazingo covered porch addition in Raleigh, featuring a 21-by-14-foot structure, insulated roof, finished ceiling, recessed lights and ceiling fan.",
+    metaDescription: "See the Mazingo covered porch addition in Raleigh, a 21-by-14-foot porch with a finished ceiling, recessed lighting, and a ceiling fan.",
     type: "Covered porch addition",
-    status: "In Progress",
-    heroImage: "/images/projects/mazingo-covered-porch-framing-overall.webp",
-    overview: "This in-progress Raleigh townhouse project adds an approximately 21-by-14-foot covered porch designed to create a more comfortable and usable outdoor living area. The new roof structure connects the porch to the existing home and will include an insulated roof assembly, finished ceiling, recessed lighting, and a ceiling fan.",
+    status: "Completed project",
+    heroImage: "/images/projects/mazingo-covered-porch-finished-entry.webp",
+    overview: "This Raleigh townhouse gained an approximately 21-by-14-foot screened porch. The elevated porch connects to the existing home under a new insulated gable roof, with a finished ceiling, recessed lighting, and a ceiling fan.",
     relatedLinks: [
       { href: "/services/porches-and-decks", label: "Explore Porches & Decks" },
       { href: "/service-areas/raleigh-nc", label: "Raleigh remodeling" },
     ],
     rooms: [
       {
-        name: "Construction Progress",
-        description: "Construction is progressing on the new elevated porch and gable roof. These updated exterior views show the porch structure, stairs, railings, lattice skirting, gable, and connection to the existing townhouse. Additional photographs will be added as the remaining finish details are completed.",
+        name: "Finished Porch",
         images: [
+          "mazingo-covered-porch-finished-exterior.webp",
+          "mazingo-covered-porch-finished-interior.webp",
+          "mazingo-covered-porch-finished-screen-wall.webp",
+          "mazingo-covered-porch-finished-ceiling.webp",
+        ],
+      },
+      {
+        name: "During Construction",
+        images: [
+          "mazingo-covered-porch-framing-overall.webp",
           "mazingo-covered-porch-roof-framing-detail.webp",
           "mazingo-covered-porch-exterior-front.webp",
           "mazingo-covered-porch-exterior-wide.webp",
@@ -1620,7 +1629,7 @@ export const serviceAreaProjectPresentation: Readonly<Record<string, ServiceArea
   "raleigh-nc": {
     projectSlugs: ["mazingo-covered-porch-addition", "hutter-whole-house-remodel-addition", "brown-bathroom", "janet-home-addition"],
     cardImages: {
-      "mazingo-covered-porch-addition": "/images/projects/mazingo-covered-porch-framing-overall.webp",
+      "mazingo-covered-porch-addition": "/images/projects/mazingo-covered-porch-finished-entry.webp",
       "hutter-whole-house-remodel-addition": "/images/projects/hutter-living-01-corrected.webp",
       "brown-bathroom": "/images/projects/brown-bath-02.webp",
       "janet-home-addition": "/images/projects/janet-progress-0135.webp",
@@ -1773,6 +1782,11 @@ export const projectImageAltText: Readonly<Record<string, string>> = {
   "mid-century-bath-cary-shower.webp": "Front view of a Cary bathroom walk-in shower with green vertical tile, black fixtures, and clear glass enclosure",
   "mid-century-bath-cary-vanity.webp": "Cary bathroom double walnut vanity with patterned wallcovering, individual mirrors, and warm sconces",
   "mid-century-bath-cary-shelving.webp": "Open wood shelves with towels and storage beside the walnut vanity in a Cary bathroom renovation",
+  "mazingo-covered-porch-finished-entry.webp": "Finished Mazingo covered porch with white stair railings, screen door, and lattice skirting",
+  "mazingo-covered-porch-finished-exterior.webp": "Wide exterior view of the finished Mazingo porch, gable roof, lattice skirting, and stairs",
+  "mazingo-covered-porch-finished-interior.webp": "Mazingo porch interior with a vaulted white ceiling, ceiling fan, and finished decking",
+  "mazingo-covered-porch-finished-screen-wall.webp": "Mazingo porch interior looking toward the screened wall, white railings, and decking",
+  "mazingo-covered-porch-finished-ceiling.webp": "Detail of the white porch ceiling, recessed lights, and black ceiling fan",
   "mazingo-covered-porch-framing-overall.webp": "Wide construction view of the in-progress Mazingo elevated covered porch framing and gable roof attached to a Raleigh townhouse",
   "mazingo-covered-porch-roof-framing-detail.webp": "Closer construction view of the Mazingo covered porch posts, floor framing, roof rafters, gable sheathing, and townhouse connection",
   "mazingo-covered-porch-exterior-front.webp": "Front exterior view of the Mazingo covered porch addition with new wood stairs and railings",

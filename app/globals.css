@@ -262,10 +262,6 @@ h3 { line-height: 1.25; }
 .outdoor-kicker { display: block; margin-top: 50px; color: var(--accent); font-size: .72rem; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
 .outdoor-hero h1 { max-width: 920px; margin: 8px 0 22px; color: white; font-size: clamp(3.2rem, 5.65vw, 6.1rem); line-height: .9; letter-spacing: -.075em; text-shadow: 0 4px 30px rgba(0,0,0,.16); }
 .outdoor-hero h1 em { color: var(--accent); font-style: italic; }
-.outdoor-hero-headline { min-height: 3.76em; overflow: hidden; }
-.outdoor-hero-headline span { display: none; }
-.outdoor-hero-headline span.is-visible { display: block; animation: outdoor-headline-in .7s cubic-bezier(.2,.75,.25,1) both; }
-@keyframes outdoor-headline-in { from { opacity: 0; transform: translateX(-10%); } to { opacity: 1; transform: translateX(0); } }
 .outdoor-hero p { max-width: 515px; color: rgba(255,255,255,.9); font-size: clamp(1.05rem, 1.5vw, 1.25rem); }
 .outdoor-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
 .outdoor-hero-actions .light { border-color: rgba(255,255,255,.76); color: white; }
@@ -345,7 +341,7 @@ h3 { line-height: 1.25; }
 .outdoor-consultation-review small { display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,.78); font-size: .54rem; font-weight: 800; letter-spacing: .06em; line-height: 1.25; text-transform: uppercase; }
 .outdoor-ad-options { padding: clamp(72px, 9vw, 130px) 0 54px; background: #fff8e9; }
 .outdoor-ad-options-heading { display: flex; justify-content: space-between; gap: 34px; align-items: end; padding-bottom: 27px; border-bottom: 4px solid var(--navy); }
-.outdoor-ad-options-heading > span { color: var(--navy); font-family: var(--font-display), serif; font-size: clamp(2.2rem, 4vw, 4.25rem); line-height: .9; letter-spacing: -.055em; }
+.outdoor-ad-options-heading > h2 { color: var(--navy); font-family: var(--font-display), serif; font-size: clamp(2.2rem, 4vw, 4.25rem); line-height: .9; letter-spacing: -.055em; }
 .outdoor-ad-options-heading p { max-width: 430px; margin: 0; color: var(--navy); font-size: .86rem; font-weight: 600; line-height: 1.55; }
 .outdoor-options-offer { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin-top: 26px; padding: 22px 26px; color: white; background: var(--navy); border-left: 8px solid var(--accent); }
 .outdoor-options-offer > div { display: grid; grid-template-columns: auto 1fr; column-gap: 17px; align-items: baseline; }
@@ -498,7 +494,7 @@ h3 { line-height: 1.25; }
 .project-card:hover img { transform: scale(1.03); }
 .project-card-overlay { position: absolute; inset: auto 0 0; padding: 80px 34px 30px; color: white; background: linear-gradient(transparent, rgba(7,25,47,.92)); }
 .project-card-overlay span { color: var(--accent); font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
-.project-card-overlay h2 { margin: 8px 0; color: white; font-size: var(--heading-size); }
+.project-card-overlay :is(h2, h3) { margin: 8px 0; color: white; font-size: var(--heading-size); }
 .project-card-overlay p { max-width: 640px; margin-bottom: 0; color: rgba(255,255,255,.72); font-size: var(--body-copy-size); line-height: var(--body-copy-line-height); }
 .project-card-link { display: inline-flex; margin-top: 18px; padding-bottom: 3px; color: white; border-bottom: 2px solid var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 
@@ -701,7 +697,7 @@ h3 { line-height: 1.25; }
   .project-card, .project-card-wide { grid-column: auto; min-height: 490px; }
   .project-card-overlay { padding: 44px 20px 18px; }
   .project-card-overlay span { font-size: .6rem; letter-spacing: .08em; }
-  .project-card-overlay h2 { margin: 5px 0; font-size: clamp(1.35rem, 7vw, 1.9rem); line-height: 1.08; }
+  .project-card-overlay :is(h2, h3) { margin: 5px 0; font-size: clamp(1.35rem, 7vw, 1.9rem); line-height: 1.08; }
   .project-card-overlay p { font-size: var(--body-copy-size); line-height: var(--body-copy-line-height); }
   .project-card-link { margin-top: 11px; font-size: .68rem; }
   .project-story-summary { grid-template-columns: 1fr; gap: 24px; }
@@ -738,7 +734,7 @@ h3 { line-height: 1.25; }
 
 @media (max-width: 480px) {
   .project-card-overlay { padding: 28px 14px 12px; }
-  .project-card-overlay h2 { font-size: 1.22rem; }
+  .project-card-overlay :is(h2, h3) { font-size: 1.22rem; }
   .project-card-overlay p { font-size: var(--body-copy-size); line-height: var(--body-copy-line-height); }
 }
 
@@ -755,3 +751,5 @@ h3 { line-height: 1.25; }
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+.intro-band p a, .outdoor-project-evidence p a { text-decoration: underline; text-underline-offset: .18em; }

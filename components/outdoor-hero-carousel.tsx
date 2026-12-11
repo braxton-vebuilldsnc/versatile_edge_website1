@@ -21,8 +21,6 @@ const slides = [
   },
 ];
 
-const headlines = ["Dinners outside.", "Game days outside.", "Entertaining outside.", "Peaceful outside time."];
-
 export function OutdoorHeroCarousel() {
   const [activeSlide, setActiveSlide] = useState(0);
 
@@ -59,24 +57,5 @@ export function OutdoorHeroCarousel() {
         ))}
       </div>
     </div>
-  );
-}
-
-export function OutdoorHeroHeadline() {
-  const [visibleHeadlines, setVisibleHeadlines] = useState(1);
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (visibleHeadlines >= headlines.length) return;
-    const timeout = window.setTimeout(() => setVisibleHeadlines((current) => current + 1), 1100);
-    return () => window.clearTimeout(timeout);
-  }, [visibleHeadlines]);
-
-  return (
-    <h1 className="outdoor-hero-headline" aria-live="polite">
-      {headlines.map((headline, index) => (
-        <span key={headline} className={index < visibleHeadlines ? "is-visible" : ""}>{headline}</span>
-      ))}
-    </h1>
   );
 }

@@ -43,10 +43,10 @@ export default async function NamedProjectPage({ params }: Props) {
         <div className="site-container project-story-summary">
           <div>
             <span className="eyebrow">Project story</span>
-            <h2>One project, organized by space.</h2>
+            <h2>{"storyHeading" in project ? project.storyHeading : "One project, organized by space."}</h2>
           </div>
           <div>
-            <p>{project.overview}</p>
+            <p>{"story" in project ? project.story : project.overview}</p>
             <span className="project-status">{project.status}</span>
             {"relatedLinks" in project && project.relatedLinks && (
               <div className="service-area-priority-links">

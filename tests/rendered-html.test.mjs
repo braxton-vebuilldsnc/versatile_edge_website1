@@ -312,15 +312,15 @@ test("exports the approved content and global back-to-top control", async () => 
   assert.match(janet, /janet-roof-framing-interior/);
   assert.match(janet, /alt="Interior view of exposed roof rafters, wall framing, and subfloor in the Janet home addition"/);
   assert.match(mazingo, /<title>Mazingo Covered Porch Addition in Raleigh, NC \| Versatile Edge<\/title>/);
-  assert.match(mazingo, /<meta name="description" content="Follow the Mazingo covered porch addition in Raleigh, featuring a 21-by-14-foot structure, insulated roof, finished ceiling, recessed lights and ceiling fan\./);
+  assert.match(mazingo, /<meta name="description" content="See the Mazingo covered porch addition in Raleigh, a 21-by-14-foot porch with a finished ceiling, recessed lighting, ceiling fan, and new stairs\./);
   assert.match(mazingo, /<link rel="canonical" href="https:\/\/versatileedgellc\.com\/projects\/mazingo-covered-porch-addition"/);
-  assert.match(mazingo, /This in-progress Raleigh townhouse project adds an approximately 21-by-14-foot covered porch/);
-  assert.match(mazingo, /Framing is underway for the new elevated porch and gable roof/);
+  assert.match(mazingo, /This Raleigh townhouse gained an approximately 21-by-14-foot covered porch/);
+  assert.match(mazingo, /Earlier photos show how the elevated porch, stairs, railings, and gable roof took shape/);
   assert.match(mazingo, /href="\/services\/porches-and-decks"/);
   assert.match(mazingo, /href="\/service-areas\/raleigh-nc"/);
-  assert.match(mazingo, /mazingo-covered-porch-framing-overall[^>]*loading="eager"[^>]*fetchPriority="high"/);
+  assert.match(mazingo, /mazingo-covered-porch-finished-stairs[^>]*loading="eager"[^>]*fetchPriority="high"/);
   assert.match(mazingo, /mazingo-covered-porch-roof-framing-detail[^>]*alt="Closer construction view of the Mazingo covered porch posts, floor framing, roof rafters, gable sheathing, and townhouse connection"/);
-  assert.equal((mazingo.match(/<img[^>]+src="\/images\/projects\/mazingo-covered-porch-framing-overall\.webp"/g) ?? []).length, 1, "primary image should not be duplicated on its project page");
+  assert.equal((mazingo.match(/<img[^>]+src="\/images\/projects\/mazingo-covered-porch-finished-stairs\.webp"/g) ?? []).length, 2, "hero image and its documented gallery view should both render");
   assert.match(projects, /href="\/projects\/mazingo-covered-porch-addition"/);
   assert.match(raleigh, /href="\/projects\/mazingo-covered-porch-addition"/);
   assert.match(porches, /href="\/projects\/mazingo-covered-porch-addition"/);
@@ -331,13 +331,13 @@ test("exports the approved content and global back-to-top control", async () => 
 
 test("exports the approved homepage SEO metadata and contractor schema", async () => {
   const home = await readFile(htmlPath("/"), "utf8");
-  assert.match(home, /<title>Home Remodeling Raleigh NC \| Versatile Edge LLC<\/title>/);
-  assert.match(home, /<meta name="description" content="Versatile Edge provides quality home remodeling in Raleigh, NC, including kitchens, bathrooms, additions, screened porches, decks, windows, and whole-home renovations\."/);
+  assert.match(home, /<title>Home Remodeling in Raleigh, NC \| Versatile Edge LLC<\/title>/);
+  assert.match(home, /<meta name="description" content="Licensed Raleigh remodeling contractor for kitchens, bathrooms, home additions, screened porches and decks. See completed Wake County projects and request a consultation\."/);
   // Vinext normalizes the root URL by omitting its trailing slash in rendered HTML.
   assert.match(home, /<link rel="canonical" href="https:\/\/versatileedgellc\.com\/?"/);
-  assert.match(home, /<meta property="og:title" content="Home Remodeling Raleigh NC \| Versatile Edge LLC"/);
-  assert.match(home, /Raleigh Home Remodeling, Built Around the Way You Live\./);
-  assert.match(home, /licensed residential general contractor helping Raleigh and Wake County homeowners/);
+  assert.match(home, /<meta property="og:title" content="Home Remodeling in Raleigh, NC \| Versatile Edge LLC"/);
+  assert.match(home, /<h1>Home Remodeling in Raleigh, NC<\/h1>/);
+  assert.match(home, /A licensed residential general contractor/);
   assert.match(home, /href="\/projects\/hutter-whole-house-remodel-addition"/);
   assert.match(home, /Built for Raleigh and Wake County Homes\./);
   assert.match(home, /href="\/service-areas\/raleigh-nc"/);
@@ -354,14 +354,14 @@ test("exports the approved Raleigh service-area content, metadata, and discovery
     readFile(htmlPath("/about"), "utf8"),
     readFile(path.join(root, "deployment", "IMAGE-SOURCES.md"), "utf8"),
   ]);
-  assert.match(raleigh, /<title>Raleigh Home Remodeling Contractor \| Versatile Edge<\/title>/);
-  assert.match(raleigh, /<meta name="description" content="Explore Raleigh home remodeling with Versatile Edge, a licensed NC general contractor for kitchens, bathrooms, additions, screened porches, and renovations\."/);
-  assert.match(raleigh, /<h1>Home Remodeling in Raleigh, North Carolina<\/h1>/);
+  assert.match(raleigh, /<title>Raleigh Remodeling Projects &amp; Services \| Versatile Edge<\/title>/);
+  assert.match(raleigh, /<meta name="description" content="See real Raleigh remodels, additions, and porches, from a historic whole-home renovation to a Five Points addition and a finished townhouse porch\."/);
+  assert.match(raleigh, /<h1>Raleigh Remodels, Additions and Porches<\/h1>/);
   assert.match(raleigh, /<link rel="canonical" href="https:\/\/versatileedgellc\.com\/service-areas\/raleigh-nc"/);
-  assert.match(raleigh, /<meta property="og:title" content="Raleigh Home Remodeling Contractor \| Versatile Edge"/);
+  assert.match(raleigh, /<meta property="og:title" content="Raleigh Remodeling Projects &amp; Services \| Versatile Edge"/);
   assert.match(raleigh, /<meta property="og:url" content="https:\/\/versatileedgellc\.com\/service-areas\/raleigh-nc"/);
-  assert.match(raleigh, /raleigh-nc-capitol\.webp/);
-  assert.match(raleigh, /North Carolina State Capitol framed by trees in downtown Raleigh/);
+  assert.match(raleigh, /hutter-living-01-corrected\.webp/);
+  assert.match(raleigh, /Finished Hutter family room addition in historic Raleigh/);
   assert.match(raleigh, /A personal commitment behind every project\./);
   assert.match(raleigh, /don-owner-introduction\.m4v/);
   for (const route of [
@@ -373,7 +373,7 @@ test("exports the approved Raleigh service-area content, metadata, and discovery
   ]) assert.match(raleigh, new RegExp(`href="${route}"`), route);
   assert.match(raleigh, /Currently in progress/);
   assert.match(raleigh, /Five Points, Raleigh, NC/);
-  assert.match(raleigh, /Versatile Edge\. Remodeling Raleigh Homes to Your Style &amp; the Way You Live\./);
+  assert.match(raleigh, /Planning a renovation in Raleigh/);
   assert.match(home, /href="\/service-areas\/raleigh-nc"/);
   assert.match(footer, /href="\/service-areas\/raleigh-nc"/);
   assert.match(sourceInventory, /Carol M\. Highsmith/);
@@ -399,9 +399,11 @@ test("exports all eleven approved service-area pages with unique metadata, local
     assert.ok(title && !titles.has(title), `${city} needs a unique title`);
     assert.ok(description && !descriptions.has(description), `${city} needs a unique description`);
     titles.add(title); descriptions.add(description);
-    assert.match(html, new RegExp(`<h1>Home Remodeling in ${city.replace("-", "-")}, North Carolina<\\/h1>`));
-    assert.match(html, new RegExp(`<link rel="canonical" href="https://versatileedgellc\\.com${route}"`));
-    assert.match(html, new RegExp(`Versatile Edge\\. Remodeling ${city} Homes to Your Style &amp; the Way You Live\\.`));
+    const heading = slug === "raleigh-nc" ? "Raleigh Remodels, Additions and Porches" : `Home Remodeling in ${city}, North Carolina`;
+    const localContext = slug === "raleigh-nc" ? "Planning a renovation in Raleigh" : `Remodeling ${city} Homes to Your Style &amp; the Way You Live`;
+    assert.ok(html.includes(`<h1>${heading}</h1>`), route);
+    assert.ok(html.includes(`<link rel="canonical" href="https://versatileedgellc.com${route}"`), route);
+    assert.ok(html.includes(localContext), route);
     assert.match(html, /A personal commitment behind every project\./);
     assert.match(home, new RegExp(`href="${route}"`));
     assert.match(footer, new RegExp(`href="${route}"`));

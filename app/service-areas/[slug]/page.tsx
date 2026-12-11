@@ -38,7 +38,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = serviceAreaPages.find((item) => item.slug === slug);
   if (!page) return {};
   const url = `https://versatileedgellc.com/service-areas/${page.slug}`;
-  const searchTitle = `${page.city} Home Remodeling Contractor | Versatile Edge`;
+  const searchTitle = page.slug === "raleigh-nc"
+    ? "Raleigh Remodeling Projects & Services | Versatile Edge"
+    : `${page.city} Home Remodeling Contractor | Versatile Edge`;
   return {
     title: { absolute: searchTitle },
     description: page.description,
@@ -67,6 +69,35 @@ export default async function ServiceAreaPage({ params }: Props) {
     return area ? [area] : [];
   });
 
+  const featureProjectsEarly = ["raleigh-nc", "cary-nc", "apex-nc", "garner-nc"].includes(page.slug);
+  const projectSection = (
+    <section className="section service-area-projects">
+      <div className="site-container">
+        <div className="section-heading">
+          <div><span className="eyebrow">{page.city} projects</span><h2>{page.projectHeading ?? `Real work in ${page.city} homes.`}</h2></div>
+          <p>{page.projectIntroduction ?? "Explore finished renovations and work in progress."}</p>
+        </div>
+        <div className="project-grid service-area-project-grid">
+          {featuredProjects.map((project, index) => {
+            const local = (page.locallyVerifiedProjectSlugs ?? page.projectSlugs).includes(project.slug);
+            const image = projectPresentation?.cardImages[project.slug] ?? project.heroImage;
+            const alt = projectImageAltText[image.split("/").at(-1) ?? ""] ?? project.title;
+            return (
+              <article className={index === 0 ? "project-card project-card-wide" : "project-card"} key={project.slug}>
+                <ResponsiveImage src={image} alt={alt} sizes="(max-width: 760px) calc(100vw - 30px), (max-width: 1240px) 50vw, 610px" />
+                <div className="project-card-overlay">
+                  <span>{local ? `${page.city} · ` : "Service-area example · "}{project.status} · {project.type}</span>
+                  <h3>{project.title}</h3><p>{project.overview}</p>
+                  <a className="project-card-link" href={`/projects/${project.slug}`}>View {project.shortTitle}</a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+
   return (
     <>
       <JsonLd data={serviceAreaPageSchema(page)} />
@@ -90,6 +121,8 @@ export default async function ServiceAreaPage({ params }: Props) {
         )}
       </section>
 
+      {featureProjectsEarly && projectSection}
+
       <section className="section service-area-intro">
         <div className="site-container split-intro">
           <div><span className="eyebrow">Built around the property</span><h2>{page.localContext.heading}</h2></div>
@@ -100,8 +133,6 @@ export default async function ServiceAreaPage({ params }: Props) {
           </div>
         </div>
       </section>
-
-      <OwnerIntroduction showAboutLink />
 
       {page.priorityServices ? (
         <>
@@ -125,6 +156,7 @@ export default async function ServiceAreaPage({ params }: Props) {
                       <div className="service-area-priority-links">
                         <a href={`/services/${service.slug}`} className="text-link">Explore {service.title.toLowerCase()} <ArrowRight size={18} /></a>
                         {project && <a href={`/projects/${project.slug}`} className="text-link">{section.projectLabel} <ArrowRight size={18} /></a>}
+                        {page.slug === "knightdale-nc" && section.slug === "bathroom-renovations" && <a href="/contact" className="text-link">Discuss your Knightdale bathroom <ArrowRight size={18} /></a>}
                       </div>
                     </div>
                     {project && <ResponsiveImage src={projectPresentation?.priorityImages[section.slug] ?? project.heroImage} alt={`${project.title}, a Versatile Edge ${project.type.toLowerCase()} project`} sizes="(max-width: 760px) calc(100vw - 30px), 50vw" />}
@@ -169,6 +201,8 @@ export default async function ServiceAreaPage({ params }: Props) {
         </section>
       )}
 
+      <OwnerIntroduction showAboutLink />
+
       <section className="section service-area-planning dark-section">
         <div className="site-container">
           <div className="section-heading light-heading">
@@ -186,29 +220,7 @@ export default async function ServiceAreaPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="section service-area-projects">
-        <div className="site-container">
-          <div className="section-heading">
-            <div><span className="eyebrow">{page.city} project perspective</span><h2>{page.projectHeading ?? `Real work in ${page.city} homes.`}</h2></div>
-            <p>{page.projectIntroduction ?? "These project records use only locations supported by Versatile Edge’s existing project data. Active construction is identified separately from completed work."}</p>
-          </div>
-          <div className="project-grid service-area-project-grid">
-            {featuredProjects.map((project, index) => {
-              const local = (page.locallyVerifiedProjectSlugs ?? page.projectSlugs).includes(project.slug);
-              return (
-                <article className={index === 0 ? "project-card project-card-wide" : "project-card"} key={project.slug}>
-                  <ResponsiveImage src={projectPresentation?.cardImages[project.slug] ?? project.heroImage} alt={projectImageAltText[(projectPresentation?.cardImages[project.slug] ?? project.heroImage).split("/").at(-1) ?? ""] ?? `${project.title}, ${local ? `a verified ${page.city} project` : "a Versatile Edge project example"}`} sizes="(max-width: 760px) calc(100vw - 30px), (max-width: 1240px) 50vw, 610px" />
-                  <div className="project-card-overlay">
-                    <span>{local ? `${page.city} · ` : "Service-area example · "}{project.status} · {project.type}</span>
-                    <h2>{project.title}</h2><p>{project.overview}</p>
-                    <a className="project-card-link" href={`/projects/${project.slug}`}>View project</a>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+      {!featureProjectsEarly && projectSection}
 
       <section className="section service-area-process soft-section">
         <div className="site-container">

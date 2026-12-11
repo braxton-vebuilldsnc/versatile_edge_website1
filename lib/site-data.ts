@@ -99,17 +99,13 @@ export const services = [
     title: "Porches & Decks",
     shortTitle: "Porches & Decks",
     icon: PanelsTopLeft,
-    image: "/images/projects/walsh-deck-cable-railing.webp",
+    image: "/images/projects/mazingo-covered-porch-finished-exterior.webp",
     eyebrow: "Outdoor rooms for Carolina living",
     summary:
       "Build a deck, screened porch, or covered outdoor space designed for how you relax, gather, and move between home and yard.",
     intro:
       "North Carolina outdoor spaces need sound framing, weather-conscious materials, and details that connect naturally to the existing home. We build for comfort now and durability over time.",
     highlights: ["Decks and screened porches", "Covered outdoor living", "Durable, climate-aware materials"],
-    projectSpotlight: {
-      slug: "mazingo-covered-porch-addition",
-      label: "Follow the Mazingo covered porch addition in Raleigh",
-    },
     faq: [
       ["Can you add a roof or screened enclosure?", "Yes. We evaluate the existing structure, rooflines, drainage, and permit requirements before finalizing the design."],
       ["Which decking materials do you use?", "Material recommendations depend on appearance, maintenance expectations, exposure, and budget."],
@@ -320,6 +316,15 @@ export const namedProjects = [
   {
     slug: "hutter-whole-house-remodel-addition",
     title: "Hutter – Whole House Remodel and Addition",
+    seoTitle: "Historic Raleigh Whole-Home Remodel & Addition | Versatile Edge",
+    storyHeading: "A new kitchen, family room and bedroom for a historic Raleigh home",
+    story: "The remodel connected the kitchen, pantry and dining areas while adding a family room and bedroom. In the new family room, broad windows and a vaulted ceiling frame the home’s original brick fireplace. Two bathrooms and built-in storage completed the interior work.",
+    relatedLinks: [
+      { href: "/service-areas/raleigh-nc", label: "Raleigh home remodeling" },
+      { href: "/services/kitchen-renovations", label: "Kitchen remodeling" },
+      { href: "/services/home-additions", label: "Home additions" },
+      { href: "/services/whole-home-renovations", label: "Whole-home renovations" },
+    ],
     shortTitle: "Hutter – Whole House",
     type: "Whole-house remodel and addition",
     status: "Completed project",
@@ -338,7 +343,14 @@ export const namedProjects = [
   },
   {
     slug: "johnson-bathroom", title: "Johnson – Bathroom", shortTitle: "Johnson – Bathroom", type: "Bathroom renovation", status: "Completed project", heroImage: "/images/projects/johnson-bath-04.webp",
-    overview: "A full bathroom renovation in Wake Forest, NC, combining a frameless walk-in shower, sculptural soaking tub, custom vanity storage, and carefully coordinated gray-green tile.",
+    seoTitle: "Wake Forest Primary Bathroom Remodel | Versatile Edge",
+    storyHeading: "A walk-in shower, soaking tub and double vanity",
+    story: "The renovation brought showering, soaking and getting ready into one coordinated layout. The shower combines a bench and recessed niches with a full-height herringbone tile wall and frameless glass. Across the room, a navy double vanity pairs quartz counters and dedicated storage with layered lighting.",
+    overview: "A full primary bathroom remodel in Wake Forest, NC, with a frameless walk-in shower, freestanding soaking tub and custom double vanity.",
+    relatedLinks: [
+      { href: "/service-areas/wake-forest-nc", label: "Wake Forest home remodeling" },
+      { href: "/services/bathroom-renovations", label: "Bathroom remodeling" },
+    ],
     rooms: [
       { name: "Walk-In Shower", description: "A full-height herringbone feature wall, integrated niches, bench, and frameless glass make the tilework the focal point.", images: ["johnson-bath-03.webp"] },
       { name: "Vanity", description: "Deep navy cabinetry, warm metal fixtures, quartz surfaces, and layered lighting bring character and function to the double vanity.", images: ["johnson-bath-01.webp", "johnson-bath-02.webp"] },
@@ -357,6 +369,11 @@ export const namedProjects = [
   {
     slug: "walsh-sunroom-deck", title: "Walsh – Sunroom and Deck", shortTitle: "Walsh – Sunroom & Deck", type: "Sunroom addition and deck", status: "Completed project", heroImage: "/images/projects/walsh-sunroom-03.webp",
     overview: "A light-filled sunroom addition and low-maintenance deck in Apex, NC, create complementary indoor and outdoor places to enjoy the surrounding landscape.",
+    relatedLinks: [
+      { href: "/service-areas/apex-nc", label: "Apex home remodeling" },
+      { href: "/services/porches-and-decks", label: "Porches and decks" },
+      { href: "/services/home-additions", label: "Sunrooms and home additions" },
+    ],
     rooms: [
       { name: "Sunroom Addition", description: "Abundant glass, a soft green ceiling, and a clean white interior create a comfortable year-round room connected to the existing home.", images: ["walsh-sunroom-01.webp", "walsh-sunroom-02.webp"] },
       { name: "Deck", description: "Composite decking, a generous stair run, cable railing, and sound structural details create a durable outdoor platform.", images: ["walsh-deck-cable-railing.webp", "walsh-deck-steps.webp", "walsh-deck-rim-joist.webp"] },
@@ -365,6 +382,10 @@ export const namedProjects = [
   {
     slug: "janet-home-addition", title: "Janet – Home Addition", shortTitle: "Janet – Home Addition", type: "Home addition", status: "Currently in progress", heroImage: "/images/projects/janet-floor-plan.webp",
     overview: "An active home-addition project in Five Points, Raleigh, NC, expanding the house with a new bedroom, bathroom and laundry functions, improved everyday circulation, and a stronger connection to the back porch.",
+    relatedLinks: [
+      { href: "/service-areas/raleigh-nc", label: "Raleigh home remodeling" },
+      { href: "/services/home-additions", label: "Home additions" },
+    ],
     video: { src: "/videos/janet-jobsite-introduction.m4v", poster: "/videos/janet-jobsite-introduction-poster.webp", title: "At the start of the Janet addition" },
     rooms: [
       { name: "Project Planning", description: "The demolition and proposed-construction plans document the coordinated layout, new bedroom, bathroom and laundry functions, and porch connection before construction began.", images: [] },
@@ -437,15 +458,15 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
     state: "North Carolina",
     title: "Raleigh Home Remodeling & Renovations | Versatile Edge LLC",
     description:
-      "Explore Raleigh home remodeling with Versatile Edge, a licensed NC general contractor for kitchens, bathrooms, additions, screened porches, and renovations.",
-    h1: "Home Remodeling in Raleigh, North Carolina",
+      "See real Raleigh remodels, additions, and porches, from a historic whole-home renovation to a Five Points addition and a finished townhouse porch.",
+    h1: "Raleigh Remodels, Additions and Porches",
     eyebrow: "Raleigh residential remodeling",
-    heroImage: "/images/service-areas/raleigh-nc-capitol.webp",
-    heroAlt: "North Carolina State Capitol framed by trees in downtown Raleigh",
+    heroImage: "/images/projects/hutter-living-01-corrected.webp",
+    heroAlt: "Finished Hutter family room addition in historic Raleigh",
     introduction:
       "Raleigh homes do not all ask the same thing of a remodeling plan. An interior renovation may need to improve circulation within an established footprint, while an addition or screened porch must also respond to the lot, the existing structure, and the requirements attached to the address.",
     localContext: {
-      heading: "Versatile Edge. Remodeling Raleigh Homes to Your Style & the Way You Live.",
+      heading: "Planning a renovation in Raleigh",
       paragraphs: [
         "Raleigh includes homes in locally designated historic districts, houses shaped by established neighborhood patterns, and newer properties with different layouts and site conditions. A useful plan begins by understanding what is already there before deciding what should change.",
         "Versatile Edge brings the proposed scope, existing construction, trade work, selections, scheduling, and applicable permit steps into one coordinated conversation. That early work helps identify practical constraints before construction decisions become expensive to reverse.",
@@ -580,13 +601,13 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       {
         slug: "bathroom-renovations",
         eyebrow: "Cary bathrooms",
-        heading: "Comfort and durability beneath every finish.",
+        heading: "Bathroom Remodeling in Cary",
         paragraphs: [
           "A bathroom renovation can improve storage, lighting, ventilation, shower access, or the balance between a tub and a walk-in shower. We work through those choices with the room’s actual footprint and plumbing conditions in view.",
           "Waterproofing, substrate preparation, ventilation, fixture clearances, tile layout, and clean trade coordination matter as much as the visible materials. The goal is a room that feels calm because the technical details have been resolved.",
         ],
-        projectSlug: "johnson-bathroom",
-        projectLabel: "Review a completed bathroom renovation",
+        projectSlug: "mid-century-bath-renovation-cary",
+        projectLabel: "Tour a finished mid-century bathroom in Cary",
       },
       {
         slug: "porches-and-decks",
@@ -645,10 +666,10 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       "Explore Wake Forest home remodeling with Versatile Edge for kitchens, bathrooms, porches, decks, additions, and coordinated residential renovations.",
     h1: "Home Remodeling in Wake Forest, North Carolina",
     eyebrow: "Wake Forest residential remodeling",
-    heroImage: "/images/service-areas/wake-forest-nc-landmark.webp",
-    heroAlt: "Historic Wait Hall on the former Wake Forest College campus in Wake Forest",
+    heroImage: "/images/projects/johnson-bath-04.webp",
+    heroAlt: "Finished Johnson primary bathroom remodel in Wake Forest, NC",
     heroLead:
-      "Residential remodeling planned for the home, the lot, and the everyday rhythms of life in Wake Forest.",
+      "Kitchen remodeling, primary bathroom renovations, porches and additions for Wake Forest homes.",
     introduction:
       "Wake Forest homes range from historic properties near the original college campus to established subdivisions and newer neighborhoods. A useful renovation plan respects those differences while focusing on the homeowner’s actual priorities: better function, more comfortable rooms, durable details, and a scope that can be built responsibly.",
     localContext: {
@@ -659,7 +680,7 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       ],
     },
     serviceIntroduction:
-      "The three priority services below address common Wake Forest remodeling goals. Broader renovation, interior, addition, and window work can be coordinated when the project crosses those boundaries.",
+      "Explore kitchen and bathroom renovations, outdoor living, and additions. See the finished Johnson primary bathroom in Wake Forest.",
     serviceDescriptions: {
       "whole-home-renovations": "Coordinate multiple rooms, systems, schedules, and selections through one Wake Forest renovation plan.",
       "interior-remodeling": "Rework underused or disconnected rooms to improve movement, storage, and everyday comfort.",
@@ -673,18 +694,18 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       {
         slug: "kitchen-renovations",
         eyebrow: "Wake Forest kitchens",
-        heading: "Bring cooking, storage, and gathering into better balance.",
+        heading: "Kitchen Remodeling in Wake Forest, NC",
         paragraphs: [
           "A kitchen can look dated and still have a deeper problem: pinched circulation, scattered storage, poor task lighting, or an island that interrupts rather than supports the room. We begin with the way the household moves between food storage, preparation, cooking, cleanup, and adjacent living spaces.",
           "Cabinetry, appliances, surfaces, ventilation, plumbing, electrical work, flooring, and lighting are then coordinated around that flow. The design decisions and the construction sequence stay connected from the first layout discussion through final details.",
         ],
         projectSlug: "hutter-whole-house-remodel-addition",
-        projectLabel: "See coordinated kitchen and whole-home work",
+        projectLabel: "Tour the finished Hutter kitchen in Raleigh",
       },
       {
         slug: "bathroom-renovations",
         eyebrow: "Wake Forest bathrooms",
-        heading: "A proven local bathroom project, backed by careful construction.",
+        heading: "Primary Bathroom Remodeling in Wake Forest",
         paragraphs: [
           "The completed Johnson bathroom in Wake Forest combines a frameless walk-in shower, herringbone feature wall, soaking tub, custom vanity storage, and coordinated gray-green tile. It shows how strong visual choices depend on precise planning behind the finishes.",
           "For each bathroom, we evaluate the footprint, plumbing, ventilation, waterproofing, lighting, storage, fixture clearances, and tile transitions. That technical foundation supports a room that feels composed and works comfortably every day.",
@@ -703,8 +724,19 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
         projectSlug: "walsh-sunroom-deck",
         projectLabel: "Explore a completed sunroom and deck",
       },
+      {
+        slug: "home-additions",
+        eyebrow: "More living space",
+        heading: "Home Additions in Wake Forest",
+        paragraphs: [
+          "A bedroom or family-room addition starts with where the new space connects to the house. We also review the foundation, roof tie-in, available lot area and utility routes before settling on the footprint.",
+          "The Janet project in Raleigh shows how a bedroom addition can also improve bathroom, laundry and porch access. The case study documents the plans, foundation and framing as the work progresses.",
+        ],
+        projectSlug: "janet-home-addition",
+        projectLabel: "See the Five Points addition in Raleigh",
+      },
     ],
-    supportingServiceSlugs: ["whole-home-renovations", "interior-remodeling", "home-additions", "window-replacement"],
+    supportingServiceSlugs: ["whole-home-renovations", "interior-remodeling", "window-replacement"],
     planningHeading: "Wake Forest review begins with scope and site.",
     planningIntroduction:
       "Municipal guidance can clarify the expected documents, but final requirements remain specific to the property and proposed work.",
@@ -729,7 +761,7 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       },
     ],
     projectSlugs: ["johnson-bathroom", "hutter-whole-house-remodel-addition", "walsh-sunroom-deck"],
-    projectHeading: "Local bathroom proof, plus relevant renovation examples.",
+    projectHeading: "A completed Wake Forest bathroom and more project examples.",
     projectIntroduction:
       "The Johnson bathroom is a verified completed project in Wake Forest. The Hutter and Walsh records demonstrate related whole-home, kitchen, addition, and outdoor-living capabilities elsewhere in the service area.",
     locallyVerifiedProjectSlugs: ["johnson-bathroom"],
@@ -1217,6 +1249,17 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
     },
     priorityServices: [
       {
+        slug: "bathroom-renovations",
+        eyebrow: "Knightdale bathrooms",
+        heading: "Bathroom Remodeling in Knightdale",
+        paragraphs: [
+          "A primary bathroom may need a more comfortable shower and better storage, while a shared bathroom may need durable surfaces and a layout that supports overlapping schedules. We compare those goals with the available footprint, fixture clearances, and plumbing conditions.",
+          "Keeping the shower, toilet and vanity in their current locations can simplify the scope. Moving fixtures may require access below the floor, new drain runs and changes to electrical or ventilation. We review both layouts before pricing the work.",
+        ],
+        projectSlug: "johnson-bathroom",
+        projectLabel: "See a finished primary bathroom in nearby Wake Forest",
+      },
+      {
         slug: "kitchen-renovations",
         eyebrow: "Knightdale kitchens",
         heading: "Tailor the kitchen to the household instead of the original floor plan.",
@@ -1226,17 +1269,6 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
         ],
         projectSlug: "hutter-whole-house-remodel-addition",
         projectLabel: "See a coordinated kitchen and whole-home renovation",
-      },
-      {
-        slug: "bathroom-renovations",
-        eyebrow: "Knightdale bathrooms",
-        heading: "Build a better routine into a room that handles moisture every day.",
-        paragraphs: [
-          "A primary bathroom may need a more comfortable shower and better storage, while a shared bathroom may need durable surfaces and a layout that supports overlapping schedules. We compare those goals with the available footprint, fixture clearances, and plumbing conditions.",
-          "Ventilation, waterproofing, substrate preparation, niches, tile layout, glass, lighting, cabinetry, fixtures, and trim are planned as connected layers. Care behind the finished surfaces is what allows the room to feel simple and dependable in use.",
-        ],
-        projectSlug: "johnson-bathroom",
-        projectLabel: "Review completed bathroom craftsmanship",
       },
       {
         slug: "porches-and-decks",
@@ -1325,13 +1357,13 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       {
         slug: "kitchen-renovations",
         eyebrow: "Wendell kitchens",
-        heading: "Respect the house while making the kitchen work for life now.",
+        heading: "Kitchen Remodeling in Wendell, NC",
         paragraphs: [
           "In an older home, a kitchen may have been altered in stages, leaving disconnected storage, tight openings, or utilities that need investigation. In a newer plan, the challenge may be an undersized pantry, weak task lighting, or an island and seating arrangement that compete for the same path.",
           "We evaluate adjacent rooms, structure, appliances, ventilation, plumbing, electrical needs, cabinetry, surfaces, flooring, and lighting before locking the layout. The result can feel current without losing the proportions and transitions that make the rest of the home coherent.",
         ],
         projectSlug: "hutter-whole-house-remodel-addition",
-        projectLabel: "See a kitchen integrated with an established home",
+        projectLabel: "See how the Hutter kitchen fits an older Raleigh home",
       },
       {
         slug: "bathroom-renovations",
@@ -1423,7 +1455,7 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       ],
     },
     serviceIntroduction:
-      "Rolesville kitchens, bathrooms, and porches or decks receive the most detailed treatment here. Whole-home, interior, addition, and window work can extend the plan where a single-room scope is not enough.",
+      "Explore home additions, kitchen and bathroom remodels, and porches or decks for Rolesville homes.",
     serviceDescriptions: {
       "whole-home-renovations": "Coordinate connected Rolesville rooms, systems, and finish choices under one construction strategy.",
       "interior-remodeling": "Adapt living, work, storage, laundry, and connecting spaces to the household's actual routines.",
@@ -1434,6 +1466,17 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       "window-replacement": "Replace windows with attention to fit, flashing, insulation, water management, operation, and trim.",
     },
     priorityServices: [
+      {
+        slug: "home-additions",
+        eyebrow: "More living space",
+        heading: "Home Additions in Rolesville",
+        paragraphs: [
+          "A bedroom or family-room addition starts with where the new space connects to the house. We also review the foundation, roof tie-in, available lot area and utility routes before settling on the footprint.",
+          "The Janet project in Raleigh shows how a bedroom addition can also improve bathroom, laundry and porch access. The case study documents the plans, foundation and framing as the work progresses.",
+        ],
+        projectSlug: "janet-home-addition",
+        projectLabel: "See the Five Points addition in Raleigh",
+      },
       {
         slug: "kitchen-renovations",
         eyebrow: "Rolesville kitchens",
@@ -1468,7 +1511,7 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
         projectLabel: "Explore a completed deck and enclosed addition",
       },
     ],
-    supportingServiceSlugs: ["whole-home-renovations", "interior-remodeling", "home-additions", "window-replacement"],
+    supportingServiceSlugs: ["whole-home-renovations", "interior-remodeling", "window-replacement"],
     planningHeading: "A Rolesville address is the start of jurisdiction review, not the answer.",
     planningIntroduction:
       "Town and Wake County resources identify the likely sequence, but the exact parcel, municipal limits, scope, utilities, and current requirements determine the path.",
@@ -1549,7 +1592,7 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
       {
         slug: "kitchen-renovations",
         eyebrow: "Garner kitchens",
-        heading: "Solve the working footprint before selecting the visible layers.",
+        heading: "Kitchen Remodeling for Garner Homes",
         paragraphs: [
           "An established kitchen may have narrow circulation, fragmented storage, limited electrical capacity, or an awkward relationship to dining and living rooms. We study how the household cooks, cleans, enters, gathers, and stores food before deciding whether the best move is a targeted rebuild or a larger interior change.",
           "Cabinetry, appliances, ventilation, plumbing, electrical work, surfaces, flooring, and lighting are then developed around the chosen layout. Existing-condition investigation helps identify where the design needs flexibility for work concealed behind walls and finishes.",
@@ -1566,7 +1609,7 @@ export const serviceAreaPages: readonly ServiceAreaPage[] = [
           "The Brown project demonstrates how large-format wall surfaces, a mosaic shower floor, recessed storage, and a glass enclosure can make a compact room feel brighter and more useful. The result depends on preparation and moisture control beneath those finishes.",
         ],
         projectSlug: "brown-bathroom",
-        projectLabel: "See a compact bathroom and its construction details",
+        projectLabel: "See the Brown bathroom remodel in Raleigh",
       },
       {
         slug: "porches-and-decks",
@@ -1632,7 +1675,7 @@ export const serviceAreaProjectPresentation: Readonly<Record<string, ServiceArea
   "raleigh-nc": {
     projectSlugs: ["mazingo-covered-porch-addition", "hutter-whole-house-remodel-addition", "brown-bathroom", "janet-home-addition"],
     cardImages: {
-      "mazingo-covered-porch-addition": "/images/projects/mazingo-covered-porch-framing-overall.webp",
+      "mazingo-covered-porch-addition": "/images/projects/mazingo-covered-porch-finished-stairs.webp",
       "hutter-whole-house-remodel-addition": "/images/projects/hutter-living-01-corrected.webp",
       "brown-bathroom": "/images/projects/brown-bath-02.webp",
       "janet-home-addition": "/images/projects/janet-progress-0135.webp",
@@ -1649,7 +1692,7 @@ export const serviceAreaProjectPresentation: Readonly<Record<string, ServiceArea
     },
     priorityImages: {
       "kitchen-renovations": "/images/projects/hutter-kitchen-01.webp",
-      "bathroom-renovations": "/images/projects/johnson-bath-01.webp",
+      "bathroom-renovations": "/images/projects/mid-century-bath-cary-vanity.webp",
       "porches-and-decks": "/images/projects/walsh-deck-steps.webp",
     },
   },

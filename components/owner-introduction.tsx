@@ -12,7 +12,7 @@ export function OwnerIntroduction({ showAboutLink = false }: OwnerIntroductionPr
           <video
             controls
             playsInline
-            preload="metadata"
+            preload="none"
             poster="/videos/don-owner-introduction-poster.webp"
             aria-label="Video introduction from Don, owner of Versatile Edge"
           >

@@ -72,6 +72,13 @@ export function InquiryForm({ compact = false }: { compact?: boolean }) {
         value: 1.0,
         currency: "USD",
       });
+      const measurementId = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID;
+      if (measurementId && /^G-[A-Z0-9]+$/.test(measurementId)) {
+        window.gtag?.("event", "generate_lead", {
+          send_to: measurementId,
+          form_variant: compact ? "outdoor_pricing" : "contact",
+        });
+      }
       setStatus("sent"); setMessage("Thank you. Your project details have been sent to Versatile Edge."); form.reset();
     } catch (error) {
       window.turnstile?.reset(turnstileWidget.current ?? undefined);

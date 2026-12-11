@@ -73,7 +73,7 @@ export function InquiryForm({ compact = false }: { compact?: boolean }) {
         currency: "USD",
       });
       const measurementId = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID;
-      if (measurementId && /^G-[A-Z0-9]+$/.test(measurementId)) {
+      if (window.location.hostname === "versatileedgellc.com" && measurementId && /^G-[A-Z0-9]+$/.test(measurementId)) {
         window.gtag?.("event", "generate_lead", {
           send_to: measurementId,
           form_variant: compact ? "outdoor_pricing" : "contact",

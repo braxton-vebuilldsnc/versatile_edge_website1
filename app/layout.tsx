@@ -12,7 +12,7 @@ const manrope = Manrope({ variable: "--font-sans", subsets: ["latin"] });
 const playfair = Playfair_Display({ variable: "--font-display", subsets: ["latin"] });
 const analyticsId = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID;
 const analyticsConfig = analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId)
-  ? `gtag('config', '${analyticsId}');`
+  ? `if (window.location.hostname === 'versatileedgellc.com') gtag('config', '${analyticsId}');`
   : "";
 
 export const metadata: Metadata = {

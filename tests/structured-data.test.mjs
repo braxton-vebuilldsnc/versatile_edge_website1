@@ -228,14 +228,16 @@ test("service-area schema matches each visible service, exact FAQs, and real hie
   }
 });
 
-test("all structured-data URLs use schema.org or the production domain without development-host leakage", async () => {
+test("structured data uses production URLs and the verified Google Business Profile", async () => {
   for (const route of [...routes, "/404"]) {
     const documents = schemas(await readFile(htmlPath(route), "utf8"));
+    const profileUrl = "https://www.google.com/maps/place/Versatile+Edge+LLC/data=!4m2!3m1!1s0x0:0x44ab82a7e5cfd9cc";
+    assert.deepEqual(nodesOfType(documents, "GeneralContractor")[0].sameAs, [profileUrl], route);
     for (const url of httpUrls(documents)) {
       assert.equal(url.includes("staging.versatileedgellc.com"), false, `${route}: ${url}`);
       assert.equal(url.includes("targeting.versatileedgellc.com"), false, `${route}: ${url}`);
       assert.ok(
-        url === "https://schema.org" || new URL(url).origin === productionOrigin,
+        url === "https://schema.org" || url === profileUrl || new URL(url).origin === productionOrigin,
         `${route} contains unsupported structured-data URL ${url}`,
       );
     }
